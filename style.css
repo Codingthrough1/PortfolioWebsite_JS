@@ -1,0 +1,86 @@
+/* Reset default margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body & background */
+body {
+    background: linear-gradient(to right, #ffecd2, #fcb69f);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: #6a11cb; /* purple */
+    color: white;
+    border-bottom: 5px solid #2575fc;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* Projects Section */
+#projects {
+    padding: 50px 20px;
+    background: #fff0f5; /* light lavender */
+}
+
+#projects h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #6a11cb;
+}
+
+.project-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project {
+    background: #ffddcc;
+    padding: 20px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.project:hover {
+    transform: scale(1.05);
+    background: #ffb347;
+    color: white;
+}
+
+/* Contact Section */
+#contact {
+    text-align: center;
+    padding: 50px 20px;
+    background: #6a11cb;
+    color: white;
+}
+
+#contact h2 {
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #2575fc;
+    color: white;
+}
